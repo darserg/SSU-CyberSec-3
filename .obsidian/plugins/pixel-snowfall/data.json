@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "density": 12,
+  "pixelSize": 2,
+  "wind": 30,
+  "fallSpeed": 50,
+  "accumulate": true,
+  "maxPile": 40,
+  "cursorInteraction": true,
+  "caretCollision": true,
+  "opacity": 93,
+  "palette": "auto"
+}

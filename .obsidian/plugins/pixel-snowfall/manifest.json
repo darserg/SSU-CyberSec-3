@@ -1,0 +1,9 @@
+{
+  "id": "pixel-snowfall",
+  "name": "Pixel Snowfall",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Pixel-art snowfall with wind, drifting piles that settle, and a cursor that pushes flakes and shovels snow.",
+  "author": "You",
+  "isDesktopOnly": false
+}
