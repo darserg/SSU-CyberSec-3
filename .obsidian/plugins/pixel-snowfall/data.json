@@ -1,13 +1,17 @@
 {
   "enabled": true,
-  "density": 12,
-  "pixelSize": 2,
+  "gpu": false,
+  "density": 100,
+  "pixelSize": 3,
   "wind": 30,
-  "fallSpeed": 50,
+  "fallSpeed": 100,
   "accumulate": true,
-  "maxPile": 40,
+  "maxPilePct": 100,
+  "floorMode": "window",
+  "textCollision": "notes",
   "cursorInteraction": true,
   "caretCollision": true,
-  "opacity": 93,
+  "trailPhysics": true,
+  "opacity": 100,
   "palette": "auto"
 }

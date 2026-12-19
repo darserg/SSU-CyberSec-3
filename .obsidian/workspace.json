@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "b204b92cec93966a",
+        "id": "5042a8b2156bbb6c",
         "type": "tabs",
         "children": [
           {
-            "id": "e09d9991c9ecb607",
+            "id": "dea1e53a253fdba8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "05_Sem/Методы программирования/2026_12_18 Лекция.md",
+                "file": "05_Sem/Методы программирования/2026_09_03 Лекция.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026_12_18 Лекция"
+              "title": "2026_09_03 Лекция"
             }
           }
         ]
@@ -90,8 +90,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 312.7421875,
-    "collapsed": true
+    "width": 312.7421875
   },
   "right": {
     "id": "1f76b0b2937f44c2",
@@ -203,9 +202,11 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "e09d9991c9ecb607",
+  "active": "dea1e53a253fdba8",
   "lastOpenFiles": [
+    "05_Sem/Методы программирования/2026_09_10 Лекция.md",
     "05_Sem/Методы программирования/2026_12_18 Лекция.md",
+    "05_Sem/Методы программирования/2026_12_17 Лекции.md",
     "05_Sem/Методы программирования/Отчёт/2026_12_16.md",
     "03_Sem/ЯП/Декабрь/ЯП 05_12_2025.md",
     "03_Sem/ЯП/Ноябрь/ЯП 25_11_2025.md",
@@ -238,8 +239,6 @@
     "03_Sem/ЯП/Ноябрь/ЯП 18_11_2025.md",
     "03_Sem/ЯП/Ноябрь/ЯП 11_11_2025.md",
     "03_Sem/ЯП/Октябрь/ЯП 07_10_2025.md",
-    "03_Sem/ЯП/Ноябрь/ЯП 21_11_2025.md",
-    "05_Sem/Теория вероятности/2026_11_20 Практика.md",
     "05_Sem/Теория вероятности",
     "Untitled.canvas",
     "attachments/Figure_1.png",
