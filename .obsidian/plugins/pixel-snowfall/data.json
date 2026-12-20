@@ -1,10 +1,10 @@
 {
   "enabled": true,
   "gpu": false,
-  "density": 100,
+  "density": 24,
   "pixelSize": 3,
   "wind": 30,
-  "fallSpeed": 100,
+  "fallSpeed": 24,
   "accumulate": true,
   "maxPilePct": 100,
   "floorMode": "window",
@@ -12,6 +12,6 @@
   "cursorInteraction": true,
   "caretCollision": true,
   "trailPhysics": true,
-  "opacity": 100,
+  "opacity": 29,
   "palette": "auto"
 }
