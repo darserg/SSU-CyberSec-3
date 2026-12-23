@@ -201,7 +201,8 @@
       "obsidian-excalidraw-plugin:New drawing": false,
       "omnisearch:Omnisearch": false,
       "table-editor-obsidian:Advanced Tables Toolbar": false,
-      "pixel-snowfall:Toggle snowfall": false
+      "pixel-snowfall:Toggle snowfall": false,
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "9455ae93f891e71d",
